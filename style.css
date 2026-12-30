@@ -445,3 +445,10 @@ nav .fas{
     margin-top: -40px;
     display: block;
 }
+
+/* Inline SVG contact icons (no FontAwesome dependency) */
+.svg-icon{width:24px;height:24px;display:block}
+.contact-left p{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.contact-line-icon{color:#ff004f;display:inline-flex;flex:0 0 auto}
+.contact-line-icon .svg-icon{width:25px;height:25px}
+.social-icon a .icon-circle .svg-icon{width:26px;height:26px;color:#fff}
