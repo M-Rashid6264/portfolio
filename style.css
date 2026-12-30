@@ -284,16 +284,55 @@ nav ul li a:hover::after{
 }
 .social-icon{
     display: flex;
-    gap: 15px;
+    flex-wrap: wrap;
+    gap: 14px 12px;
+    margin-top: 30px;
 }
 .social-icon a{
+    width: 58px;
     color: #f5f5f5;
-    font-size: 30px;
-    transition: transform 0.5s, color 0.5s;
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.35s ease, color 0.35s ease;
 }
-.social-icon a:hover{
-    color: #ff004f;
+.social-icon a i,
+.social-icon a b{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 7px;
+    border: 1px solid rgba(255, 0, 79, 0.55);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #262626, #111111);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    font-size: 24px;
+    transition: background 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+.social-icon a b{
+    font-size: 17px;
+    letter-spacing: 0.5px;
+}
+.social-icon a span{
+    display: block;
+    font-size: 11px;
+    line-height: 1.2;
+    color: #d9d9d9;
+}
+.social-icon a:hover,
+.social-icon a:focus-visible{
+    color: #ffffff;
     transform: translateY(-5px);
+    outline: none;
+}
+.social-icon a:hover i,
+.social-icon a:hover b,
+.social-icon a:focus-visible i,
+.social-icon a:focus-visible b{
+    background: linear-gradient(145deg, #ff004f, #b8003a);
+    box-shadow: 0 12px 26px rgba(255, 0, 79, 0.35);
+    transform: scale(1.06);
 }
 .btn2{
     display: inline-block;
