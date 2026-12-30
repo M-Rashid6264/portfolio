@@ -1,56 +1,295 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Muhammad Rashid | Lab Instructor, Unity Developer, Software Engineer</title>
-<meta name="description" content="Muhammad Rashid — CS Lab Instructor at University of South Asia, Unity 3D Developer, Software Engineer, WordPress/SEO and STEAM Trainer from Pakistan.">
-<style>body{font-family:system-ui,Arial,sans-serif;margin:0;background:#07111f;color:#e8eef7;line-height:1.6}header,section,footer{max-width:1050px;margin:auto;padding:36px 22px}h1{font-size:44px;margin:8px 0}h2{color:#2dd4bf}.card{background:#101e33;border:1px solid #24405f;border-radius:14px;padding:20px;margin:14px 0}a{color:#5eead4}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.tag{display:inline-block;background:#123c3a;padding:4px 10px;border-radius:20px;margin:3px}</style></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Rashid | Lab Instructor, Unity Developer, Software Engineer</title>
+    <meta name="description" content="Muhammad Rashid — CS Lab Instructor at University of South Asia, Unity 3D Developer, Software Engineer, WordPress/SEO and STEAM Trainer from Pakistan.">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js"crossorigin="anonymous"></script>
+</head>
 <body>
-<header><p>Assalam-o-Alaikum, I am</p><h1>Muhammad Rashid</h1>
-<p><strong>Lab Instructor (CS & Software Engineering) | Unity 3D Developer (C#) | Software Engineer | WordPress & SEO | STEAM Trainer</strong></p>
-<p>Pakistan · <a href="mailto:muhammadrashidshabeer@gmail.com">muhammadrashidshabeer@gmail.com</a> · <a href="tel:+923042855721">+92 304 2855721</a></p>
-<p><a href="https://github.com/M-Rashid6264">GitHub</a> · <a href="https://www.linkedin.com/in/rashid-shabeer">LinkedIn</a> · <a href="https://www.linkedin.com/in/muhammad-rashid-usa">LinkedIn (Lab Instructor)</a> · <a href="https://leetcode.com/u/M-Rashid6264">LeetCode</a> · <a href="https://codeforces.com/profile/muhammadrashidshabeer">Codeforces</a></p>
-<p><span class="tag">100+ students trained</span><span class="tag">CGPA 3.54/4.00</span><span class="tag">Unity Certified A+</span></p></header>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" alt="Muhammad Rashid logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Services">Service</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"> </i>
 
-<section><h2>About</h2><p>BS Software Engineering graduate and Computer Science Lab Instructor at the University of South Asia. I teach programming and STEAM, build Unity games and software, and develop WordPress websites with SEO. My work connects teaching, practical software, IoT/robotics and game development.</p></section>
+            </nav>
+            <div class="header-text">
+                <p id="typewriter">Welcome</p>
+                <p>I am a <span id="role-text" class="role-text">Lab Instructor</span></p>
+                <h1>Hi, I'm <span>Muhammad Rashid</span><br>from Pakistan</h1>
+            </div>
+        </div>
+    </div>
+<!----------------About---------- -->
+    <div id="About">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>BS Software Engineering graduate and Computer Science Lab Instructor at the University of South Asia. I teach programming and STEAM, build Unity games and software, and develop WordPress websites with SEO. My work connects teaching, practical software, IoT/robotics and game development. I have trained 100+ students, hold a Unity Certified Game Development qualification (NAVTTC, Grade A+), and graduated with a CGPA of 3.54/4.00.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">skills</p>
+                        <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                        <p class="tab-links" onclick="opentab('Profiles')">Profiles</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Programming</span><br>C, C++, C#, Java, Python, JavaScript and SQL</li>
+                            <li><span>Software &amp; Game Development</span><br>OOP, data structures, algorithms, SDLC, .NET fundamentals, Unity 3D / Unity 6 and C# gameplay systems</li>
+                            <li><span>Web &amp; Databases</span><br>HTML5, CSS3, WordPress, Elementor, SEO, REST APIs, MySQL and database design</li>
+                            <li><span>Teaching, STEAM &amp; IT</span><br>Python and computer science teaching, STEAM/AI/robotics/IoT training, Arduino, IT support, computer lab administration, MS Excel/Word and data handling</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span>Sep 2026 – Present</span><br><strong>Lab Instructor — Computer Science &amp; Software Engineering, University of South Asia, Cantt Campus Lahore</strong><br>Teaching and lab support for CS/SE students, programming fundamentals, Python and practical computing. Publishing Python Fundamentals and Operating System teaching series with infographics on LinkedIn.</li>
+                            <li><span>May 2025 – Sep 2026</span><br><strong>Tech Fellow, LearnOBots, Islamabad</strong><br>Trained 100+ students in STEAM, AI, robotics, IoT and computer science through hands-on projects and mentoring; maintained labs and provided IT support.</li>
+                            <li><span>3-month internship · completion letter 10-01-2026</span><br><strong>Unity Game Developer Intern, Software District, NASTP Cantt Lahore</strong><br>Developed gameplay features, debugging and project optimization in C#/Unity.</li>
+                            <li><span>Oct 2023 – May 2025</span><br><strong>WordPress Website Developer &amp; SEO, PermaRank (remote)</strong><br>Responsive WordPress design, performance optimization, plugins/APIs, bug fixing and technical SEO.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>Feb 2021 – Feb 2025</span><br><strong>BS Software Engineering</strong><br>Abbottabad University of Science and Technology (AUST), Havelian · CGPA: 3.54 / 4.00</li>
+                            <li><span>Certifications</span><br>Unity Certified Game Development — NAVTTC, Grade A+, Feb–May 2024<br>DigiSkills: WordPress, SEO, Digital Marketing and Freelancing<br>Coursera WordPress — 13 Jul 2024</li>
+                            <li><span>Training</span><br>ATS Applied Training — Data Science training, Summer 2023<br>NSDC Basic Computer — Grade A, 2019–20<br>LearnOBots STEAM training · ARTECH 2024 FYP Poster<br>MindLuster: Body Language, Emotional Intelligence and Image Management</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Profiles">
+                        <ul>
+                            <li><span>GitHub</span><br><a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer">github.com/M-Rashid6264</a></li>
+                            <li><span>LinkedIn</span><br><a href="https://www.linkedin.com/in/rashid-shabeer" target="_blank" rel="noopener noreferrer">linkedin.com/in/rashid-shabeer</a><br><a href="https://www.linkedin.com/in/muhammad-rashid-usa" target="_blank" rel="noopener noreferrer">linkedin.com/in/muhammad-rashid-usa</a> (Lab Instructor)</li>
+                            <li><span>Problem Solving</span><br><a href="https://leetcode.com/u/M-Rashid6264" target="_blank" rel="noopener noreferrer">LeetCode — M-Rashid6264</a><br><a href="https://codeforces.com/profile/muhammadrashidshabeer" target="_blank" rel="noopener noreferrer">Codeforces — muhammadrashidshabeer</a></li>
+                            <li><span>Teaching Series</span><br>Python Fundamentals and Operating System series with infographics for students, published on my Lab Instructor LinkedIn profile.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ----------------Services---------- -->
+    <div id="Services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="Services-lists">
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>Software Development</h2>
+                    <p>Desktop and backend applications built with clean, maintainable code and practical data workflows.</p>
+                </div>
+                <div>
+                    <i class="fas fa-crop-alt"></i>
+                    <h2>WordPress Development</h2>
+                    <p>Responsive WordPress websites with tailored themes, plugins, performance improvements, and SEO foundations.</p>
+                </div>
+                <div>
+                    <i class="fa fa-line-chart" aria-hidden="true"></i>
+                    <h2>Technical SEO</h2>
+                    <p>Technical SEO implementation focused on search visibility, site speed, and reliable user experiences.</p>
+                </div>
+                <div>
+                    <i class="fas fa-app-store"></i>
+                    <h2>Unity Game Development</h2>
+                    <p>Unity 3D / Unity 6 gameplay systems, player controls, AI, UI, and optimized game mechanics using C#.</p>
+                </div>
+                <div>
+                    <i class="fa fa-exclamation" aria-hidden="true"></i>
+                    <h2>Database Design</h2>
+                    <p>MySQL-backed data management, relational design, CRUD operations, and secure application workflows.</p>
+                </div>
+                <div>
+                    <i class="fa fa-language" aria-hidden="true"></i>
+                    <h2>IT Training &amp; Support</h2>
+                    <p>Hands-on programming and technology training, lab administration, troubleshooting, and user support.</p>
+                </div>
+                <div>
+                    <i class="fas fa-code"></i>
+                    <h2>STEAM &amp; Robotics Training</h2>
+                    <p>STEAM, AI, robotics and IoT training for students through hands-on projects — 100+ students trained.</p>
+                </div>
+                <div>
+                    <i class="fa fa-language" aria-hidden="true"></i>
+                    <h2>Python &amp; CS Teaching</h2>
+                    <p>Programming fundamentals, Python and operating system concepts taught with clear examples and infographics.</p>
+                </div>
+            </div>
+        </div>
 
-<section><h2>Experience</h2>
-<div class="card"><h3>Lab Instructor — Computer Science & Software Engineering</h3><p><strong>University of South Asia, Cantt Campus Lahore · Sep 2026–Present</strong><br>Teaching and lab support for CS/SE students, programming fundamentals, Python and practical computing. Publishing Python Fundamentals and Operating System teaching series with infographics on LinkedIn.</p></div>
-<div class="card"><h3>Tech Fellow — LearnOBots, Islamabad</h3><p><strong>May 2025–Sep 2026</strong><br>Trained 100+ students in STEAM, AI, robotics, IoT and computer science through hands-on projects and mentoring.</p></div>
-<div class="card"><h3>Unity Game Developer Intern — Software District, NASTP Cantt Lahore</h3><p><strong>3-month internship, completion letter 10-01-2026</strong><br>Gameplay features, debugging and project optimization in C#/Unity.</p></div>
-<div class="card"><h3>WordPress Website Developer & SEO — PermaRank</h3><p><strong>Oct 2023–May 2025, remote</strong><br>Responsive WordPress design, performance optimization, plugins/APIs and SEO.</p></div>
-</section>
+    </div>
+    <!-- ----------------Portfolio---------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/Mobile Shop Inventory management.png?v=20260813" alt="Mobile Shop Inventory Management System">
+                    <div class="layer"><h3>Mobile Shop Inventory Management System</h3>
+                    <p>A C# Windows Forms and MySQL desktop application for inventory, customers, suppliers, sales, purchases, invoices, and secure authentication.</p>
+                    <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" aria-label="View Muhammad Rashid's GitHub profile"><i class="fas fa-external-link-alt" ></i></a>
+                </div>
+                </div>
+                <div class="work">
+                    <img src="images/Northern War Zone Poster.jpeg?v=20260813" alt="Northern War Zone game poster">
+                    <div class="layer"><h3>Northern War Zone</h3>
+                        <p>Unity 6 story game set in the fictional Zaran Valley, inspired by North Waziristan. Main hero Amar Khan, with friends Rashid and Kashif helping poor villagers. Survival • Justice • Hope. Developed by Kashif Khan &amp; M Rashid, supervised by Mr Wajid Khan. Private repository — in testing.</p>
+                        <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" aria-label="View Muhammad Rashid's GitHub profile"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/Agriculture and Monitoring system.png?v=20260813" alt="Smart Agriculture Monitoring System">
+                    <div class="layer"><h3>Smart Agriculture Monitoring System</h3>
+                        <p>An Arduino and C++ IoT project using soil moisture, DHT11, and ultrasonic sensors with automated irrigation and a live OLED display.</p>
+                        <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" aria-label="View Muhammad Rashid's GitHub profile"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="Unity 2D Platformer">
+                    <div class="layer"><h3>Unity 2D Platformer</h3>
+                        <p>Double jump, coyote time, enemy patrol AI, collectibles and smooth camera.</p>
+                        <a href="https://github.com/M-Rashid6264/Unity-2D-Platformer" target="_blank" rel="noopener noreferrer" aria-label="View Unity 2D Platformer on GitHub"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="Unity Endless Runner 3D">
+                    <div class="layer"><h3>Unity Endless Runner 3D</h3>
+                        <p>3-lane movement, jump/slide, object pooling, procedural obstacles and high score.</p>
+                        <a href="https://github.com/M-Rashid6264/Unity-Endless-Runner-3D" target="_blank" rel="noopener noreferrer" aria-label="View Unity Endless Runner 3D on GitHub"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="Unity TopDown Shooter">
+                    <div class="layer"><h3>Unity TopDown Shooter</h3>
+                        <p>Mouse aim, weapons/reload, enemy AI and escalating waves.</p>
+                        <a href="https://github.com/M-Rashid6264/Unity-TopDown-Shooter" target="_blank" rel="noopener noreferrer" aria-label="View Unity TopDown Shooter on GitHub"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="Anti-Sleep Driver System">
+                    <div class="layer"><h3>Anti-Sleep Driver System</h3>
+                        <p>Safety-focused driver alert project.</p>
+                        <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" aria-label="View Muhammad Rashid's GitHub profile"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="RashiTech SD Card Doctor">
+                    <div class="layer"><h3>RashiTech SD Card Doctor</h3>
+                        <p>Windows utility for USB/SD diagnosis, repair, formatting and recovery.</p>
+                        <a href="https://github.com/M-Rashid6264/RashiTech-SDCardDoctor" target="_blank" rel="noopener noreferrer" aria-label="View RashiTech SD Card Doctor on GitHub"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/background.png" alt="FlashFix Pro and Rashi-YD">
+                    <div class="layer"><h3>FlashFix Pro &amp; Rashi-YD</h3>
+                        <p>C# application project and TypeScript project, available on GitHub.</p>
+                        <a href="https://github.com/M-Rashid6264/FlashFix-Pro" target="_blank" rel="noopener noreferrer" aria-label="View FlashFix Pro on GitHub"><i class="fas fa-external-link-alt" ></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" class="btn">See more on GitHub</a>
+        </div>
+    </div>
+    <!-- ----------------Contact---------- -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa fa-envelope-o" aria-hidden="true"></i> <a href="mailto:muhammadrashidshabeer@gmail.com">muhammadrashidshabeer@gmail.com</a></p>
+                    <p><i class="fa fa-envelope-o" aria-hidden="true"></i> <a href="mailto:muhammad.rashid@usa.edu.pk">muhammad.rashid@usa.edu.pk</a></p>
+                    <p><i class="fa fa-phone-square" aria-hidden="true"></i> <a href="tel:+923042855721">+92 304 2855721</a></p>
+                    <p><i class="fa fa-map-marker" aria-hidden="true"></i> Lahore, Punjab, Pakistan</p>
+                    <div class="social-icon">
+                        <a href="https://github.com/M-Rashid6264" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/rashid-shabeer" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/muhammad-rashid-usa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Lab Instructor"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>
+                        <a href="mailto:muhammadrashidshabeer@gmail.com" aria-label="Email"><i class="fa fa-envelope-o" aria-hidden="true"></i></a>
+                    </div>
+                    <p><a href="https://leetcode.com/u/M-Rashid6264" target="_blank" rel="noopener noreferrer">LeetCode</a> · <a href="https://codeforces.com/profile/muhammadrashidshabeer" target="_blank" rel="noopener noreferrer">Codeforces</a></p>
+                        <a href="images/Muhammad-Rashid-CV.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text"name="Name" placeholder="Yourname" required>
+                        <input type="email"name="Email"placeholder="YourEmail" required>
+                        <textarea name="Message"  rows="6" placeholder="YourMessage"></textarea>
+                        <button type="Submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Thanks for visiting.</p>
+        </div>
+    </div>
+    <script>
+        var tablinks= document.getElementsByClassName("tab-links");
+        var tabcontents= document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
 
-<section><h2>Education & Certificates</h2>
-<div class="card"><p><strong>BS Software Engineering</strong> — Abbottabad University of Science and Technology (AUST), Havelian, Feb 2021–Feb 2025, CGPA 3.54/4.00.</p>
-<ul><li>Unity Certified Game Development — NAVTTC, Grade A+, Feb–May 2024</li>
-<li>DigiSkills: WordPress, SEO, Digital Marketing, Freelancing</li>
-<li>Coursera WordPress — 13 Jul 2024</li>
-<li>ATS Applied Training — Data Science training, Summer 2023</li>
-<li>NSDC Basic Computer — Grade A, 2019–20</li>
-<li>LearnOBots STEAM training; ARTECH 2024 FYP Poster</li>
-<li>MindLuster: Body Language, Emotional Intelligence, Image Management</li></ul></div></section>
+    <script>
+        var sidemeu= document.getElementById("sidemenu");
 
-<section><h2>Skills</h2><p>
-<span class="tag">C</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span>
-<span class="tag">Unity 3D / Unity 6</span><span class="tag">WordPress</span><span class="tag">HTML/CSS</span><span class="tag">Elementor</span><span class="tag">SEO</span>
-<span class="tag">Arduino / IoT</span><span class="tag">Robotics</span><span class="tag">MySQL</span><span class="tag">Git/GitHub</span><span class="tag">Visual Studio</span>
-<span class="tag">IT Support</span><span class="tag">MS Excel/Word</span><span class="tag">Data Entry</span><span class="tag">Problem Solving</span></p></section>
+        function openmenu(){
+            sidemeu.style.right= "0";
+        }
+        function closemenu(){
+            sidemeu.style.right= "-200px";
+        }
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxwyEQ8REuiAhySKgQczKSdKV4LtOF5RBYWSTJZxq-o-Fu7lDJIKkWWy5PZwA_a3t_7zg/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg= document.getElementById("msg")
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML= "Message sent successfully"
+                setTimeout(function(){
+                    msg.innerHTML=""
+                },5000)
+                form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
 
-<section><h2>Projects</h2><div class="grid">
-<div class="card"><h3>Northern War Zone</h3><p>Unity 6 story game set in fictional Zaran Valley, inspired by North Waziristan. Main hero Amar Khan, with friends Rashid and Kashif helping poor villagers. Survival • Justice • Hope. Developed by Kashif Khan & M Rashid, supervised by Mr Wajid Khan. <em>Private repository — in testing.</em></p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/Unity-2D-Platformer">Unity 2D Platformer</a></h3><p>Double jump, coyote time, enemy patrol AI, collectibles, smooth camera.</p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/Unity-Endless-Runner-3D">Unity Endless Runner 3D</a></h3><p>3-lane movement, jump/slide, object pooling, procedural obstacles, high score.</p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/Unity-TopDown-Shooter">Unity TopDown Shooter</a></h3><p>Mouse aim, weapons/reload, enemy AI, escalating waves.</p></div>
-<div class="card"><h3>Smart Agriculture IoT</h3><p>Arduino sensors, automated irrigation and monitoring.</p></div>
-<div class="card"><h3>Anti-Sleep Driver System</h3><p>Safety-focused driver alert project.</p></div>
-<div class="card"><h3>Mobile Shop Inventory</h3><p>C# WinForms + MySQL inventory, sales, purchases and invoices.</p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/RashiTech-SDCardDoctor">RashiTech SD Card Doctor</a></h3><p>Windows utility for USB/SD diagnosis, repair, formatting and recovery.</p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/FlashFix-Pro">FlashFix Pro</a></h3><p>C# application project.</p></div>
-<div class="card"><h3><a href="https://github.com/M-Rashid6264/Rashi-YD">Rashi-YD</a></h3><p>TypeScript project.</p></div>
-</div></section>
+        const roles = ['Lab Instructor', 'Unity Developer', 'Software Engineer', 'WordPress & SEO', 'STEAM Trainer'];
+        const roleText = document.getElementById('role-text');
+        let currentRole = 0;
 
-<section><h2>Teaching Series</h2><p>Python Fundamentals and Operating System series with infographics for students, published on my Lab Instructor LinkedIn profile.</p></section>
-
-<section><h2>Contact</h2><p>Email: <a href="mailto:muhammadrashidshabeer@gmail.com">muhammadrashidshabeer@gmail.com</a><br>
-University email: <a href="mailto:muhammad.rashid@usa.edu.pk">muhammad.rashid@usa.edu.pk</a><br>
-GitHub: <a href="https://github.com/M-Rashid6264">github.com/M-Rashid6264</a></p></section>
-<footer><p>© Muhammad Rashid — Lab Instructor, Unity Developer, Software Engineer.</p></footer>
-</body></html>
+        setInterval(() => {
+            roleText.classList.add('role-changing');
+            setTimeout(() => {
+                currentRole = (currentRole + 1) % roles.length;
+                roleText.textContent = roles[currentRole];
+                roleText.classList.remove('role-changing');
+            }, 250);
+        }, 2600);
+      </script>
+</body>
+</html>
